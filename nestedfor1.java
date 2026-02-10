@@ -1,0 +1,19 @@
+//nested forloop-in one for the another for is written
+  //  for(initialization;condition;inc/dec){
+  //     for(initialization;condition;inc/dec){
+  //       block of code
+  //    }
+  //  }
+public class nestedfor1 {
+    public static void main(String[] args) {
+        
+    
+  for(int i=1;i<4;i++){
+    for(int j=1;j<4;j++){
+      System.out.println("ivalue:"+i + "jvalue:"+j);
+    }
+  }
+
+    
+}
+}
